@@ -19,54 +19,33 @@ Currently, there is a need in Jordan for a dependable and efficient on-demand pe
        1. The system shall allow the user to enter their first name, last name, phone number, email, and password to create a new account.
        1. The system shall verify the user’s data and shall verify their phone number by sending a verification code to their phone number/ email.
       
+1. The system shall provide the option to switch views if the user is registered as both a customer and a driver.
+1. The system shall provide the following for the customers:
+   1. The system shall provide a search bar for customers to search for categories/ locations/ items.
+   1. The system shall display all the categories the customer can choose from.   
+       1. If the customer chooses a category, the system shall display a list of all items within that category.
+       1. The system shall allow the customer to add items to the cart.
+       1. The system shall allow the customer to attach a picture or add more information to their order such as a written description.
+       1. The system shall allow the customer to choose a specific location from which to order their items.    
+       1. The system shall allow the customer to add their items to the cart.	
+       1. The system shall allow the customer to view their cart.
+       1. The system shall allow the customer to place another order/ order more items from another category.
+       1. The system shall allow the customer to check out.
+       1. The system shall provide a cost estimate for the delivery service fees for the order.
+       1. The system shall display the best pricing out of all the prices that each driver nearby offers to the customer.
+       1. The system shall allow the customer to accept or reject pricing and pay cash or online.
+       1. The system shall allow the customer to cancel the order.
+       1. The system shall display the order’s progress to the customer.            
+       1. The system shall display a confirmation page of the order completion, along with all the receipts of all items purchased.
+       1. The system shall allow the customer to pay cash or online.        
+       1. The system shall allow the customer to rate the driver’s service.            
+       1. The system shall provide a profile page for the customer. 
+                 
+                  
 
-1. 1. 
-1. 1. 
-1. 1.  
-     1. 
-  
+                  
 
-2.	The system shall provide the option to switch views if the user is registered as both a customer and a driver.
-
-3.	The system shall provide the following for the customers:
-
-       3.1 The system shall provide a search bar for customers to search for categories/ locations/ items.
-
-       3.2 The system shall display all the categories the customer can choose from.
-
-                  3.2.1 If the customer chooses a category, the system shall display a list of all items within that category.
-
-                  3.2.2 The system shall allow the customer to add items to the cart.
-
-                  3.2.3 The system shall allow the customer to attach a picture or add more information to their order such as a written description.
-
-                  3.2.4 The system shall allow the customer to choose a specific location from which to order their items.
-
-                  3.2.5 The system shall allow the customer to add their items to the cart.
-
-                  3.2.6 The system shall allow the customer to view their cart.
-
-                  3.2.7 The system shall allow the customer to place another order/ order more items from another category.
-
-                  3.2.8 The system shall allow the customer to check out.
-
-                  3.2.9 The system shall provide a cost estimate for the delivery service fees for the order.
-
-                  3.2.10 The system shall display the best pricing out of all the prices that each driver nearby offers to the customer.
-
-                  3.2.11 The system shall allow the customer to accept or reject pricing and pay cash or online.
-
-                  3.2.12 The system shall allow the customer to cancel the order.
-
-                  3.2.13 The system shall display the order’s progress to the customer.
-
-                  3.2.14 The system shall display a confirmation page of the order completion, along with all the receipts of all items purchased.
-
-                  3.2.15 The system shall allow the customer to pay cash or online.
-
-                  3.2.16 The system shall allow the customer to rate the driver’s service.
-
-       3.3	The system shall provide a profile page for the customer.
+       
 
                   3.3.1	The system shall allow the customer to check their balance, their current orders, and their history orders, and to log out.
 
