@@ -3,28 +3,28 @@ Online ordering is a valuable service to many individuals, yet it often comes wi
 
 Currently, there is a need in Jordan for a dependable and efficient on-demand personal delivery service that allows users to order from various stores through a single order within a mobile application. Addressing this gap in the market, there is an opportunity for a user-friendly app that meets customer demands by offering personal driver services and convenient "bring it to me" or "send it on my behalf" solutions.
 
+
+
+
 ## Requirements 
-1.	The system shall allow the user to log in or sign up.
+1. The system shall allow the user to log in or sign up.
+   1. If the user already has an account, the system shall allow the user to log in.
+       1. The system shall allow the user to log in using Google/ Facebook.
+       1. The system shall allow the user to enter their username/ email/ phone number, and password to log in.
+       1. The system shall verify the user’s data.
+       1. If the user forgets their password, the system shall allow the user to reset the password.
+       1.  The system shall allow the user to log in either as a customer or as a driver if the user is registered as a driver.
+   1. If the user does not have an account, the system shall allow the user to create a new account.
+       1. The system shall allow the user to create a new account using Google/ Facebook/ Twitter.
+       1. The system shall allow the user to enter their first name, last name, phone number, email, and password to create a new account.
+       1. The system shall verify the user’s data and shall verify their phone number by sending a verification code to their phone number/ email.
+      
 
-       1.1 If the user already has an account, the system shall allow the user to log in.
-
-                  1.1.1 The system shall allow the user to log in using Google/ Facebook.
-
-                  1.1.2 The system shall allow the user to enter their username/ email/ phone number, and password to log in.
-
-                  1.1.3 The system shall verify the user’s data.
-
-                  1.1.4 If the user forgets their password, the system shall allow the user to reset the password.
-
-                  1.1.5 The system shall allow the user to log in either as a customer or as a driver if the user is registered as a driver.
-
-       1.2 If the user does not have an account, the system shall allow the user to create a new account.
-
-                  1.2.1 The system shall allow the user to create a new account using Google/ Facebook/ Twitter.
-
-                  1.2.2 The system shall allow the user to enter their first name, last name, phone number, email, and password to create a new account.
-
-                  1.2.3 The system shall verify the user’s data and shall verify their phone number by sending a verification code to their phone number/ email.
+1. 1. 
+1. 1. 
+1. 1.  
+     1. 
+  
 
 2.	The system shall provide the option to switch views if the user is registered as both a customer and a driver.
 
