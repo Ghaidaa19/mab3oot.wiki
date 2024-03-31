@@ -91,4 +91,4 @@ Currently, there is a need in Jordan for a dependable and efficient on-demand pe
 |---|---|
 |description |The user will create a new account using email and password and by filling in their data (or with Google/ Facebook).|
 |Used By/ Actors|1.customer. 2. Driver.|
-|
+|Preconditions|
