@@ -42,51 +42,39 @@ Currently, there is a need in Jordan for a dependable and efficient on-demand pe
        1. The system shall provide a profile page for the customer. 
                  
                   
-
-                  
-
+   1. The system shall provide a profile page for the customer.
+       1. The system shall allow the customer to check their balance, their current orders, and their history orders, and to log out.             
+       1. The system shall allow the customer to manage their account.
+       1. The system shall allow the customer to apply as a driver.
        
+1. The system shall provide the following for the drivers:
+   1. If the customer chooses to apply as a driver, the system shall allow the customer to register as a driver.
+       1.The system shall ask the customer to fill in additional data and verify it. 
+       1. The system shall check if the customer meets the qualifications to register as a driver.           
+       1. If the driver is accepted, the system shall display a screen that allows the driver to begin a shift.
+     
+    1. If the courier chooses to take orders, the system shall display all placed orders by customers nearby on a map/ with a list view
+       1. The system shall provide a cost estimate for the order. 	
+       1. The system shall allow the courier to choose an order to work on and to enter the pricing of their choice for that order.
+       1. If the customer rejects the courier‘s pricing, the system shall notify the courier and the system shall allow the courier to re-price.        
+       1. If the customer accepts the pricing, the system shall display a confirmation for the order.
+       1. The system shall display/ track the order in progress details.          
+       1. The system shall allow the courier to contact the customer during the order progress.
+       1. The system shall display a screen showing the order details after completion.
+       1. The system shall allow the driver to attach/ upload all trip’s receipts to the system and to the customer.
+    
+    1. The system shall provide a profile page for the driver.
+       1. The system shall allow the driver to check their balance, their current orders, their history orders, and their ratings, and to log out.
+       1. The system shall allow the driver to manage their account.  
 
-                  3.3.1	The system shall allow the customer to check their balance, their current orders, and their history orders, and to log out.
 
-                  3.3.2	The system shall allow the customer to manage their account.
 
-                  3.3.3	The system shall allow the customer to apply as a driver.
 
-4.	The system shall provide the following for the drivers:
-
-       4.1 If the customer chooses to apply as a driver, the system shall allow the customer to register as a driver.
-
-                  4.1.1 The system shall ask the customer to fill in additional data and verify it.
-
-                  4.1.2 The system shall check if the customer meets the qualifications to register as a driver.
-
-                  4.1.3 If the driver is accepted, the system shall display a screen that allows the driver to begin a shift.
-
-       4.2 If the Driver chooses to take orders, the system shall display all placed orders by customers nearby on a map/ with a list view.
-
-                  4.2.1 The system shall provide a cost estimate for the order.
-
-                  4.2.2 The system shall allow the Driver to choose an order to work on and to enter the pricing of their choice for that order.
- 4.2.3 If the customer rejects the Driver ‘s pricing, the system shall notify the Driver and the system shall allow the Driver to re-price.
-
-4.2.4 If the customer accepts the pricing, the system shall display a confirmation for the order.
-
-4.2.5 The system shall display/ track the order in progress details.
-
-4.2.6 The system shall allow the Driver to contact the customer during the order progress.
-
-4.2.7 The system shall display a screen showing the order details after completion.
-
-4.2.7 The system shall allow the driver to attach/ upload all trip receipts to the system and to the customer.
-
-4.3 The system shall provide a profile page for the driver.
-
-## use case diagram 
+## Use Case Diagram 
 
 ![](https://github.com/Ghaidaa19/mab3oot/blob/main/mab3oot.png)
 
-## use case table 
+## Use Case Table 
 |name|sign up|
 |---|---|
 |description |The user will create a new account using email and password and by filling in their data (or with Google/ Facebook).|
