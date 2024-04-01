@@ -193,6 +193,7 @@ Introducing a comprehensive delivery app, we aim to provide a seamless experienc
 |---|---|
 |1.The user will click on “Continue as Customer.”|1.1 System allows the user to log in to customer view.|
 
+
 ### table 4
 
 |name|continue as driver|
@@ -203,6 +204,11 @@ Introducing a comprehensive delivery app, we aim to provide a seamless experienc
 2.The user must enter their data correctly.|
 |Postconditions|1.The app will allow the user to log in as a driver and will display customer view.|
 |Exceptions|1.If there is a system error or connectivity issue during the process, the system displays an error message and prompts the user to try again.|
+
+##### flow of events 
+|actor|system|
+|---|---|
+|1.The user will click on “Continue as Driver.”|1.1System allows the user to log in to Driver view.|
 
 ### table 5
 
@@ -215,6 +221,11 @@ Introducing a comprehensive delivery app, we aim to provide a seamless experienc
 2.The system retains the search history for future reference.|
 |Exceptions|1.If there is a system error or connectivity issue during the search, the system displays an error message and prompts the user to try again.2.If the user inputs irrelevant information, the system will present alternative suggestions|
 |Include|1.Choose Category.|
+
+##### flow of events 
+|actor|system|
+|---|---|
+|1.The customer enters search keywords, filters, or other criteria to specify the desired services through the search bar displayed on the home page.2.The customer reviews the search results and selects a specific category/ service for more details.|1.1The system processes the search request and retrieves relevant services based on the user's input.1.2The system displays a list of matching items, including brief descriptions and relevant details.|
 
 
 
