@@ -74,9 +74,13 @@ Currently, there is a need in Jordan for a dependable and efficient on-demand pe
 
 ![](https://github.com/Ghaidaa19/mab3oot/blob/main/mab3oot.png)
 
-## Use Case Table 
+## Use Case Table
+# table 1 
 |name|sign up|
 |---|---|
 |description |The user will create a new account using email and password and by filling in their data (or with Google/ Facebook).|
 |Used By/ Actors|1.customer. 2. Driver.|
 |Preconditions|1.The user must have a valid email.2.The user must fill in their data correctly.3.The user must have a phone valid number|
+|postcondetion|1.the system will ask the user to log in.|
+|Exceptions|1.If the email does not exist, or is already used, the app shall show an error message that tells the user to enter a another one.
+2.If the user’s phone number is not authenticated shall show an error and ask again for a phone number or to resend the code.
