@@ -96,10 +96,18 @@ Currently, there is a need in Jordan for a dependable and efficient on-demand pe
 |Description|the user will log in to the application using email and password(or withe google/facebook)|
 |Used By/ Actors|1.Customer.2.Driver.|
 |Preconditions|1.The user must have a valid account.2.The user must enter their data correctly.|
+|Exceptions|1.If the email is wrong the app shall show an error message that tells the user to re-enter it.2.If the password is wrong the app shall show an error message that tells the user to re-enter it or to reset password if the user forgets it.3.If the user leaves the form empty, the system shall show an error message telling the user to enter their data.4.If the user is not registered, the system shall ask the user to create a new account.|
+|Extend|1.Continue with Google.2.Continue with Facebook.|
+|Include|1.Continue as Customer.
+2.Continue as Driver.|
+
 
 ##### flow of events 
 |actor|system|
 |---|---|
+|1.User will open the application.2.User will press login.|1.1System will ask the user whether they want to log in or register.2.1System opens login form requesting login credentials.2.2System allows the user to log in.|
+
+
 
 
 
