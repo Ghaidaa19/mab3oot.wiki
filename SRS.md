@@ -82,5 +82,13 @@ Currently, there is a need in Jordan for a dependable and efficient on-demand pe
 |Used By/ Actors|1.customer. 2. Driver.|
 |Preconditions|1.The user must have a valid email.2.The user must fill in their data correctly.3.The user must have a phone valid number|
 |postcondetion|1.the system will ask the user to log in.|
-|Exceptions|1.If the email does not exist, or is already used, the app shall show an error message that tells the user to enter a another one.
-2.If the user’s phone number is not authenticated shall show an error and ask again for a phone number or to resend the code.
+|Exceptions|1.If the email does not exist, or is already used, the app shall show an error message that tells the user to enter a another one.2.If the user’s phone number is not authenticated shall show an error and ask again for a phone number or to resend the code.|
+|Extend|1.Sign up with Google.2.Sign up with Facebook.|
+
+#flow of events 
+|actor|system|
+|---|---|
+1.The user will press signup.2.The user enters their full name, e-mail, password, and phone number and presses “create an account.”3.The user enters the code.|1.1System opens signup form requesting full name, e-mail, password, and phone number.2.1System validates the user input.2.2System authenticates phone numbers by sending a code to the user.2.3System asks the user to enter the code sent to their email or phone number.3.1System confirms registration.3.2System navigates to the log in page and asks the user to log in.|
+
+
+
