@@ -67,6 +67,40 @@ Currently, there is a need in Jordan for a dependable and efficient on-demand pe
        1. The system shall allow the driver to check their balance, their current orders, their history orders, and their ratings, and to log out.
        1. The system shall allow the driver to manage their account.  
 
+
+## Quality Attributes
+1. Login and Registration Experience:**
+     1. Provide multiple login options including Google/Facebook/Twitter accounts.
+     1. Seamless and straightforward login process, allowing users to choose their preferred method.
+
+1. Account Management:**
+     1. Ability to update and manage account information easily.
+     1. Password reset option for users who forget their passwords.
+
+1. Customer Experience:**
+     1. User-friendly and intuitive interface for customers.
+     1. Advanced search feature for customers to easily find locations and products.
+     1. Clear information about service costs and delivery prices.
+
+1. Ordering Experience:**
+     1.  Simple and direct ordering process, allowing customers to add and modify items to their cart easily.
+     1.  Multiple payment options including cash and online payment.
+
+1. Store Experience:**
+     1. Provide a comprehensive view of all available categories and items.
+     1. Display the best available prices to customers, optimizing decision-making.
+
+1. Order Management and Rating:**
+     1. Provide up-to-date and accurate information about order status and service ratings.
+     1. Facilitate order cancellation and enable customers to provide feedback on service quality.
+
+1. Driver Experience:**
+     1. Easy and efficient registration and qualification procedures for potential drivers.
+     1. Provide a dedicated user interface for drivers to efficiently receive and execute orders.
+
+1. Account Management for Drivers:**
+     1. Provide account management features for drivers including checking balances, tracking orders, and viewing service ratings.
+
 ## Assumptions
 
 Introducing a comprehensive delivery app, we aim to provide a seamless experience, allowing users to order from diverse stores, request personal drivers for delivery services, and shop effortlessly in both Arabic and English. Our commitment extends to ensuring secure payments, reliable driver networks, and a user-friendly mobile application tailored to the local market.
