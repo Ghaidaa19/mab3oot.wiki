@@ -154,10 +154,33 @@ Introducing a comprehensive delivery app, we aim to provide a seamless experienc
 |Postconditions|1.The app will allow the user to log in as a customer and will display customer view.|
 |Exceptions|1.If there is a system error or connectivity issue during the process, the system displays an error message and prompts the user to try again.|
 
+##### flow of events 
+|actor|system|
+|---|---|
+|1.The user will click on “Continue as Customer.”|1.1 System allows the user to log in to customer view.|
 
+### table 4
 
+|name|continue as driver|
+|---|---|
+|Description|The user logs in to the application and is offered the option to log in either as a customer or a driver, and the user will continue as a driver.|
+|Used By/ Actors|Driver.|
+|Preconditions|1.The user must have a valid account.
+2.The user must enter their data correctly.|
+|Postconditions|1.The app will allow the user to log in as a driver and will display customer view.|
+|Exceptions|1.If there is a system error or connectivity issue during the process, the system displays an error message and prompts the user to try again.|
 
+### table 5
 
+|name|Search Services.|
+|---|---|
+|Description|The customer will search for a specific service, category, or an item within the application.|
+|Used By/ Actors|customer|
+|Preconditions|1.The user is logged into the system..|
+|Postconditions|1.The user can view items within the selected service.
+2.The system retains the search history for future reference.|
+|Exceptions|1.If there is a system error or connectivity issue during the search, the system displays an error message and prompts the user to try again.2.If the user inputs irrelevant information, the system will present alternative suggestions|
+|Include|1.Choose Category.|
 
 
 
