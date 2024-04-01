@@ -127,7 +127,32 @@ Introducing a comprehensive delivery app, we aim to provide a seamless experienc
 
 
 
+### table 2
+|name|login|
+|---|---|
+|Description|the user will log in to the application using email and password(or withe google/facebook)|
+|Used By/ Actors|1.Customer.2.Driver.|
+|Preconditions|1.The user must have a valid account.2.The user must enter their data correctly.|
+|Postconditions|1.The system will allow the user to log in as a customer or as a driver.|
+|Exceptions|1.If the email is wrong the app shall show an error message that tells the user to re-enter it.2.If the password is wrong the app shall show an error message that tells the user to re-enter it or to reset password if the user forgets it.3.If the user leaves the form empty, the system shall show an error message telling the user to enter their data.4.If the user is not registered, the system shall ask the user to create a new account.|
+|Extend|1.Continue with Google.2.Continue with Facebook.|
+|Include|1.Continue as Customer.2.Continue as Driver.|
 
+
+##### flow of events 
+|actor|system|
+|---|---|
+|1.User will open the application.2.User will press login.|1.1System will ask the user whether they want to log in or register.2.1System opens login form requesting login credentials.2.2System allows the user to log in.|
+
+### table 3
+
+|name|continue as customer|
+|---|---|
+|Description|The user logs in to the application and the system offers the option to log in either as a customer or a Driver.|
+|Used By/ Actors|1.Customer.2.Driver.|
+|Preconditions|1.The user must have a valid account.2.The user must enter their data correctly.|
+|Postconditions|1.The app will allow the user to log in as a customer and will display customer view.|
+|Exceptions|1.If there is a system error or connectivity issue during the process, the system displays an error message and prompts the user to try again.|
 
 
 
