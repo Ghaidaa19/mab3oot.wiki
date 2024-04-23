@@ -32,6 +32,11 @@ Facilitating a seamless and efficient experience, the application offers a Multi
 ## Provisional Database ER Diagram
 An Entity-Relationship (ER) Diagram was deemed unnecessary for this project, as the implementation relies on Firebase—a non-relational database model—rather than a traditional relational database.
 
+## Dataset
+You can download datasets as instructed in the original SSD project github site.
+
+
+
 
 
 
