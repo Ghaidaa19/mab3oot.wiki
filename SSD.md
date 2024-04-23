@@ -26,7 +26,8 @@ Our focus is to develop a user-friendly mobile application compatible with both 
 Facilitating a seamless and efficient experience, the application offers a Multi-Order Placement feature, allowing users to order items from various stores and locations within a single transaction, by selecting items weather through searching for them or by browsing the apps’ available categories, customers are offered the option to choose which location to get items from, add details and notes to their order, and even attach pictures of their desired items for further accuracy. The application provides a personalized ordering experience that caters to all scenarios a customer may encounter. The Pick-Up feature adds flexibility, enabling users to choose pick-up services from any location for any item. The Send-It feature brings yet another unique option, allowing users to choose send-it services to any location for any item, offering users versatile options within the application. Users can actively track and manage their ordering experience through real-time communication channels with the assigned driver. The implementation of a flexible bidding system further empowers customers, allowing them to select from multiple service providers based on different pricing options. Simultaneously, drivers gain autonomy in setting their service prices, promoting a dynamic and competitive marketplace.
 
 # 2.System Architecture:
-## Overview
+## Conceptual Class Diagram
+
 
 
 
