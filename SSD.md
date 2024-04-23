@@ -27,6 +27,10 @@ Facilitating a seamless and efficient experience, the application offers a Multi
 
 # 2.System Architecture:
 ## Conceptual Class Diagram
+![](https://github.com/Ghaidaa19/mab3oot/blob/main/FinalClassDiagram.png)
+
+## Provisional Database ER Diagram
+An Entity-Relationship (ER) Diagram was deemed unnecessary for this project, as the implementation relies on Firebase—a non-relational database model—rather than a traditional relational database.
 
 
 
