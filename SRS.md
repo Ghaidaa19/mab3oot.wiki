@@ -16,123 +16,26 @@ Online ordering is a valuable service to many individuals, yet it often comes wi
 
 Currently, there is a need in Jordan for a dependable and efficient on-demand personal delivery service that allows users to order from various stores through a single order within a mobile application. Addressing this gap in the market, there is an opportunity for a user-friendly app that meets customer demands by offering personal driver services and convenient "bring it to me" or "send it on my behalf" solutions.
 
-
-
-
-## Requirements 
-1. The system shall allow the user to log in or sign up.
-   1. If the user already has an account, the system shall allow the user to log in.
-       1. The system shall allow the user to log in using Google/ Facebook.
-       1. The system shall allow the user to enter their username/ email/ phone number, and password to log in.
-       1. The system shall verify the user’s data.
-       1. If the user forgets their password, the system shall allow the user to reset the password.
-       1.  The system shall allow the user to log in either as a customer or as a driver if the user is registered as a driver.
-   1. If the user does not have an account, the system shall allow the user to create a new account.
-       1. The system shall allow the user to create a new account using Google/ Facebook/ Twitter.
-       1. The system shall allow the user to enter their first name, last name, phone number, email, and password to create a new account.
-       1. The system shall verify the user’s data and shall verify their phone number by sending a verification code to their phone number/ email.
-      
-1. The system shall provide the option to switch views if the user is registered as both a customer and a driver.
-1. The system shall provide the following for the customers:
-   1. The system shall provide a search bar for customers to search for categories/ locations/ items.
-   1. The system shall display all the categories the customer can choose from.   
-       1. If the customer chooses a category, the system shall display a list of all items within that category.
-       1. The system shall allow the customer to add items to the cart.
-       1. The system shall allow the customer to attach a picture or add more information to their order such as a written description.
-       1. The system shall allow the customer to choose a specific location from which to order their items.    
-       1. The system shall allow the customer to add their items to the cart.	
-       1. The system shall allow the customer to view their cart.
-       1. The system shall allow the customer to place another order/ order more items from another category.
-       1. The system shall allow the customer to check out.
-       1. The system shall provide a cost estimate for the delivery service fees for the order.
-       1. The system shall display the best pricing out of all the prices that each driver nearby offers to the customer.
-       1. The system shall allow the customer to accept or reject pricing and pay cash or online.
-       1. The system shall allow the customer to cancel the order.
-       1. The system shall display the order’s progress to the customer.            
-       1. The system shall display a confirmation page of the order completion, along with all the receipts of all items purchased.
-       1. The system shall allow the customer to pay cash or online.        
-       1. The system shall allow the customer to rate the driver’s service.            
-       1. The system shall provide a profile page for the customer. 
-                 
-                  
-   1. The system shall provide a profile page for the customer.
-       1. The system shall allow the customer to check their balance, their current orders, and their history orders, and to log out.             
-       1. The system shall allow the customer to manage their account.
-       1. The system shall allow the customer to apply as a driver.
-       
-1. The system shall provide the following for the drivers:
-   1. If the customer chooses to apply as a driver, the system shall allow the customer to register as a driver.
-       1.The system shall ask the customer to fill in additional data and verify it. 
-       1. The system shall check if the customer meets the qualifications to register as a driver.           
-       1. If the driver is accepted, the system shall display a screen that allows the driver to begin a shift.
-     
-    1. If the courier chooses to take orders, the system shall display all placed orders by customers nearby on a map/ with a list view
-       1. The system shall provide a cost estimate for the order. 	
-       1. The system shall allow the courier to choose an order to work on and to enter the pricing of their choice for that order.
-       1. If the customer rejects the courier‘s pricing, the system shall notify the courier and the system shall allow the courier to re-price.        
-       1. If the customer accepts the pricing, the system shall display a confirmation for the order.
-       1. The system shall display/ track the order in progress details.          
-       1. The system shall allow the courier to contact the customer during the order progress.
-       1. The system shall display a screen showing the order details after completion.
-       1. The system shall allow the driver to attach/ upload all trip’s receipts to the system and to the customer.
-    
-    1. The system shall provide a profile page for the driver.
-       1. The system shall allow the driver to check their balance, their current orders, their history orders, and their ratings, and to log out.
-       1. The system shall allow the driver to manage their account.  
-
-
-## Quality Attributes
-1. Login and Registration Experience:**
-     1. Provide multiple login options including Google/Facebook/Twitter accounts.
-     1. Seamless and straightforward login process, allowing users to choose their preferred method.
-
-1. Account Management:**
-     1. Ability to update and manage account information easily.
-     1. Password reset option for users who forget their passwords.
-
-1. Customer Experience:**
-     1. User-friendly and intuitive interface for customers.
-     1. Advanced search feature for customers to easily find locations and products.
-     1. Clear information about service costs and delivery prices.
-
-1. Ordering Experience:**
-     1.  Simple and direct ordering process, allowing customers to add and modify items to their cart easily.
-     1.  Multiple payment options including cash and online payment.
-
-1. Store Experience:**
-     1. Provide a comprehensive view of all available categories and items.
-     1. Display the best available prices to customers, optimizing decision-making.
-
-1. Order Management and Rating:**
-     1. Provide up-to-date and accurate information about order status and service ratings.
-     1. Facilitate order cancellation and enable customers to provide feedback on service quality.
-
-1. Driver Experience:**
-     1. Easy and efficient registration and qualification procedures for potential drivers.
-     1. Provide a dedicated user interface for drivers to efficiently receive and execute orders.
-
-1. Account Management for Drivers:**
-     1. Provide account management features for drivers including checking balances, tracking orders, and viewing service ratings.
-
-## Assumptions
-
-Introducing a comprehensive delivery app, we aim to provide a seamless experience, allowing users to order from diverse stores, request personal drivers for delivery services, and shop effortlessly in both Arabic and English. Our commitment extends to ensuring secure payments, reliable driver networks, and a user-friendly mobile application tailored to the local market.
-
-•To offer an app that delivers everything from all types of stores and restaurants across all areas in Jordan. 
-
-•To ensure the delivery of any item to anyone, in any condition.
-
-•Enable users to request personal drivers for shopping, item pickup, and package delivery with a few simple taps on their smartphones.
-
-•Enable customers to shop from the comfort of their homes as if they were personally picking out items from their resolute shopper.
-
-•Ensure the app is available in both Arabic and English languages.
-
-•Implement a secure and transparent payment system.
-
-•Build a reliable network of drivers to fulfill customer requests efficiently.
-
-•Develop and launch a user-friendly mobile application tailored to the Jordanian market.
+## Stakeholder Information 
+1. Banking System:
+* Pay online 
+2. Customer 
+* Search serves
+* View cart 
+* brows serves  
+* view order progress
+* rate driver 
+* apply as a driver 
+* cancel order 
+* sing up 
+* loge in 
+* view profile 
+3. Driver 
+* view orders 
+* take order 
+* sing up 
+* loge in 
+* view profile 
 
 
 ## Use Case Diagram 
@@ -239,6 +142,125 @@ Introducing a comprehensive delivery app, we aim to provide a seamless experienc
 |actor|system|
 |---|---|
 |1.The customer enters search keywords, filters, or other criteria to specify the desired services through the search bar displayed on the home page.2.The customer reviews the search results and selects a specific category/ service for more details.|1.1The system processes the search request and retrieves relevant services based on the user's input.1.2The system displays a list of matching items, including brief descriptions and relevant details.|
+
+
+
+
+## Requirements 
+1. The system shall allow the user to log in or sign up.
+   1. If the user already has an account, the system shall allow the user to log in.
+       1. The system shall allow the user to log in using Google/ Facebook.
+       1. The system shall allow the user to enter their username/ email/ phone number, and password to log in.
+       1. The system shall verify the user’s data.
+       1. If the user forgets their password, the system shall allow the user to reset the password.
+       1.  The system shall allow the user to log in either as a customer or as a driver if the user is registered as a driver.
+   1. If the user does not have an account, the system shall allow the user to create a new account.
+       1. The system shall allow the user to create a new account using Google/ Facebook/ Twitter.
+       1. The system shall allow the user to enter their first name, last name, phone number, email, and password to create a new account.
+       1. The system shall verify the user’s data and shall verify their phone number by sending a verification code to their phone number/ email.
+      
+1. The system shall provide the option to switch views if the user is registered as both a customer and a driver.
+1. The system shall provide the following for the customers:
+   1. The system shall provide a search bar for customers to search for categories/ locations/ items.
+   1. The system shall display all the categories the customer can choose from.   
+       1. If the customer chooses a category, the system shall display a list of all items within that category.
+       1. The system shall allow the customer to add items to the cart.
+       1. The system shall allow the customer to attach a picture or add more information to their order such as a written description.
+       1. The system shall allow the customer to choose a specific location from which to order their items.    
+       1. The system shall allow the customer to add their items to the cart.	
+       1. The system shall allow the customer to view their cart.
+       1. The system shall allow the customer to place another order/ order more items from another category.
+       1. The system shall allow the customer to check out.
+       1. The system shall provide a cost estimate for the delivery service fees for the order.
+       1. The system shall display the best pricing out of all the prices that each driver nearby offers to the customer.
+       1. The system shall allow the customer to accept or reject pricing and pay cash or online.
+       1. The system shall allow the customer to cancel the order.
+       1. The system shall display the order’s progress to the customer.            
+       1. The system shall display a confirmation page of the order completion, along with all the receipts of all items purchased.
+       1. The system shall allow the customer to pay cash or online.        
+       1. The system shall allow the customer to rate the driver’s service.            
+       1. The system shall provide a profile page for the customer. 
+                 
+                  
+   1. The system shall provide a profile page for the customer.
+       1. The system shall allow the customer to check their balance, their current orders, and their history orders, and to log out.             
+       1. The system shall allow the customer to manage their account.
+       1. The system shall allow the customer to apply as a driver.
+       
+1. The system shall provide the following for the drivers:
+   1. If the customer chooses to apply as a driver, the system shall allow the customer to register as a driver.
+       1.The system shall ask the customer to fill in additional data and verify it. 
+       1. The system shall check if the customer meets the qualifications to register as a driver.           
+       1. If the driver is accepted, the system shall display a screen that allows the driver to begin a shift.
+     
+    1. If the courier chooses to take orders, the system shall display all placed orders by customers nearby on a map/ with a list view
+       1. The system shall provide a cost estimate for the order. 	
+       1. The system shall allow the courier to choose an order to work on and to enter the pricing of their choice for that order.
+       1. If the customer rejects the courier‘s pricing, the system shall notify the courier and the system shall allow the courier to re-price.        
+       1. If the customer accepts the pricing, the system shall display a confirmation for the order.
+       1. The system shall display/ track the order in progress details.          
+       1. The system shall allow the courier to contact the customer during the order progress.
+       1. The system shall display a screen showing the order details after completion.
+       1. The system shall allow the driver to attach/ upload all trip’s receipts to the system and to the customer.
+    
+    1. The system shall provide a profile page for the driver.
+       1. The system shall allow the driver to check their balance, their current orders, their history orders, and their ratings, and to log out.
+       1. The system shall allow the driver to manage their account.  
+
+
+## Quality Attributes
+1. Login and Registration Experience:**
+     1. Provide multiple login options including Google/Facebook/Twitter accounts.
+     1. Seamless and straightforward login process, allowing users to choose their preferred method.
+
+1. Account Management:**
+     1. Ability to update and manage account information easily.
+     1. Password reset option for users who forget their passwords.
+
+1. Customer Experience:**
+     1. User-friendly and intuitive interface for customers.
+     1. Advanced search feature for customers to easily find locations and products.
+     1. Clear information about service costs and delivery prices.
+
+1. Ordering Experience:**
+     1.  Simple and direct ordering process, allowing customers to add and modify items to their cart easily.
+     1.  Multiple payment options including cash and online payment.
+
+1. Store Experience:**
+     1. Provide a comprehensive view of all available categories and items.
+     1. Display the best available prices to customers, optimizing decision-making.
+
+1. Order Management and Rating:**
+     1. Provide up-to-date and accurate information about order status and service ratings.
+     1. Facilitate order cancellation and enable customers to provide feedback on service quality.
+
+1. Driver Experience:**
+     1. Easy and efficient registration and qualification procedures for potential drivers.
+     1. Provide a dedicated user interface for drivers to efficiently receive and execute orders.
+
+1. Account Management for Drivers:**
+     1. Provide account management features for drivers including checking balances, tracking orders, and viewing service ratings.
+
+## Assumptions
+Introducing a comprehensive delivery app, we aim to provide a seamless experience, allowing users to order from diverse stores, request personal drivers for delivery services, and shop effortlessly in both Arabic and English. Our commitment extends to ensuring secure payments, reliable driver networks, and a user-friendly mobile application tailored to the local market.
+
+•To offer an app that delivers everything from all types of stores and restaurants across all areas in Jordan. 
+
+•To ensure the delivery of any item to anyone, in any condition.
+
+•Enable users to request personal drivers for shopping, item pickup, and package delivery with a few simple taps on their smartphones.
+
+•Enable customers to shop from the comfort of their homes as if they were personally picking out items from their resolute shopper.
+
+•Ensure the app is available in both Arabic and English languages.
+
+•Implement a secure and transparent payment system.
+
+•Build a reliable network of drivers to fulfill customer requests efficiently.
+
+•Develop and launch a user-friendly mobile application tailored to the Jordanian market.
+
+
 
 
 
