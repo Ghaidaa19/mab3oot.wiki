@@ -1,15 +1,19 @@
 # table of content 
 1.[Introduction](#Introduction )
 
-2.[Requirements](#Requirements)
+2.[Stakeholder Information](Stakeholder-Information)
 
-3.[Quality Attributes](#Quality-Attributes)
+3.[Context](Context)
 
-4.[Assumptions](#Assumptions)
+4.[Requirements](#Requirements)
 
-5.[Use Case Diagram ](#Use-Case-Diagram )
+5.[Quality Attributes](#Quality-Attributes)
 
-6.[ Use Case Table](#Use-Case-Table)
+6.[Assumptions](#Assumptions)
+
+7.[Use Case Diagram ](#Use-Case-Diagram )
+
+8.[ Use Case Table](#Use-Case-Table)
  
 ## Introduction 
 Online ordering is a valuable service to many individuals, yet it often comes with challenges. It can be expensive and time-consuming, sometimes leading to frustration with current platforms that provide such services, especially when coordinating orders from multiple places or satisfying diverse family cravings from more than two restaurants. Additionally, it becomes a hassle when seeking a service that efficiently covers all your daily trips and grocery needs all at once.
@@ -53,7 +57,7 @@ Currently, there is a need in Jordan for a dependable and efficient on-demand pe
 |Exceptions|1.If the email does not exist, or is already used, the app shall show an error message that tells the user to enter a another one.2.If the user’s phone number is not authenticated shall show an error and ask again for a phone number or to resend the code.|
 |Extend|1.Sign up with Google.2.Sign up with Facebook.|
 
-##### flow of events 
+##### main flow
 |actor|system|
 |---|---|
 |1.The user will press signup.2.The user enters their full name, e-mail, password, and phone number and presses “create an account.”3.The user enters the code.|1.1System opens signup form requesting full name, e-mail, password, and phone number.2.1System validates the user input.2.2System authenticates phone numbers by sending a code to the user.2.3System asks the user to enter the code sent to their email or phone number.3.1System confirms registration.3.2System navigates to the log in page and asks the user to log in.|
@@ -70,7 +74,7 @@ Currently, there is a need in Jordan for a dependable and efficient on-demand pe
 2.Continue as Driver.|
 
 
-##### flow of events 
+##### main flow  
 |actor|system|
 |---|---|
 |1.User will open the application.2.User will press login.|1.1System will ask the user whether they want to log in or register.2.1System opens login form requesting login credentials.2.2System allows the user to log in.|
@@ -89,7 +93,7 @@ Currently, there is a need in Jordan for a dependable and efficient on-demand pe
 |Include|1.Continue as Customer.2.Continue as Driver.|
 
 
-##### flow of events 
+##### main flow  
 |actor|system|
 |---|---|
 |1.User will open the application.2.User will press login.|1.1System will ask the user whether they want to log in or register.2.1System opens login form requesting login credentials.2.2System allows the user to log in.|
@@ -104,7 +108,7 @@ Currently, there is a need in Jordan for a dependable and efficient on-demand pe
 |Postconditions|1.The app will allow the user to log in as a customer and will display customer view.|
 |Exceptions|1.If there is a system error or connectivity issue during the process, the system displays an error message and prompts the user to try again.|
 
-##### flow of events 
+##### main flow  
 |actor|system|
 |---|---|
 |1.The user will click on “Continue as Customer.”|1.1 System allows the user to log in to customer view.|
@@ -121,7 +125,7 @@ Currently, there is a need in Jordan for a dependable and efficient on-demand pe
 |Postconditions|1.The app will allow the user to log in as a driver and will display customer view.|
 |Exceptions|1.If there is a system error or connectivity issue during the process, the system displays an error message and prompts the user to try again.|
 
-##### flow of events 
+##### main flow  
 |actor|system|
 |---|---|
 |1.The user will click on “Continue as Driver.”|1.1System allows the user to log in to Driver view.|
@@ -138,7 +142,7 @@ Currently, there is a need in Jordan for a dependable and efficient on-demand pe
 |Exceptions|1.If there is a system error or connectivity issue during the search, the system displays an error message and prompts the user to try again.2.If the user inputs irrelevant information, the system will present alternative suggestions|
 |Include|1.Choose Category.|
 
-##### flow of events 
+##### main flow  
 |actor|system|
 |---|---|
 |1.The customer enters search keywords, filters, or other criteria to specify the desired services through the search bar displayed on the home page.2.The customer reviews the search results and selects a specific category/ service for more details.|1.1The system processes the search request and retrieves relevant services based on the user's input.1.2The system displays a list of matching items, including brief descriptions and relevant details.|
