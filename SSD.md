@@ -95,6 +95,30 @@ The Item class represents a product or service offered by the system. It has the
 * itemQuantity: The quantity of the item available.
 These classes are related to each other in various ways. For example, a Customer can place an Order and make a Payment using their accountBalance. An Order can contain multiple CartItems, which are associated with Items. The Item class is used to represent the products or services offered by the system, which can be added to a Cart and purchased through an Order.
 
+## Design Patterns and Principles
+
+* Singleton Pattern: This pattern ensures that a class has only one instance and provides a global point of access to it. It is useful when we need to ensure that only one object of a particular class is created.
+
+* Factory Pattern: This pattern provides an interface for creating objects in a superclass, but allows subclasses to alter the type of objects that will be created. It is useful when we need to create objects of different types based on certain conditions.
+
+* Observer Pattern: This pattern defines a one-to-many dependency between objects so that when one object changes state, all its dependents are notified and updated automatically. It is useful when we need to implement event handling or publish-subscribe systems.
+
+* Decorator Pattern: This pattern allows us to add new behavior to objects by placing them inside special wrapper objects that contain the new behavior. It is useful when we need to extend or modify the functionality of an object without changing its code.
+
+* Strategy Pattern: This pattern defines a family of algorithms, encapsulates each one, and makes them interchangeable. It is useful when we need to choose an algorithm dynamically at runtime.
+
+## Design Principles
+
+* Single Responsibility Principle (SRP): This principle states that a class should have only one reason to change. It is useful when we need to ensure that a class is focused on a single task.
+
+* Open-Closed Principle (OCP): This principle states that a class should be open for extension but closed for modification. It is useful when we need to add new functionality to a class without changing its code.
+
+* Liskov Substitution Principle (LSP): This principle states that objects of a superclass should be replaceable with objects of its subclasses without affecting the correctness of the program. It is useful when we need to ensure that inheritance is used correctly.
+
+* Interface Segregation Principle (ISP): This principle states that clients should not be forced to depend on interfaces they do not use. It is useful when we need to ensure that interfaces are focused on a single task.
+
+* Dependency Inversion Principle (DIP): This principle states that high-level modules should not depend on low-level modules. Both should depend on abstractions. It is useful when we need to ensure that dependencies are managed correctly.
+
 
 ## Provisional Database ER Diagram
 An Entity-Relationship (ER) Diagram was deemed unnecessary for this project, as the implementation relies on Firebase—
@@ -102,6 +126,16 @@ a non-relational database model—rather than a traditional relational database.
 
 ## Dataset
 You can download datasets as instructed in the original SSD project github site.
+
+## User Interface Design 
+
+
+
+
+## Dependencies
+
+
+
 
 
 
