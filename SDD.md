@@ -1,21 +1,3 @@
-# table of content 
-1.[Introduction](#Introduction )
-
-2.[System Architecture](#System-Architecture)
-
-3.[Design Patterns and Principles](#Context)
-
-4.[Requirements](#Requirements)
-
-5.[Quality Attributes](#Quality-Attributes)
-
-6.[Assumptions](#Assumptions)
-
-7.[Use Case Diagram ](#Use-Case-Diagram )
-
-8.[ Use Case Table](#Use-Case-Table)
- 
-9.[Assumptions](#Assumptions)
 # 1.Introduction:
 ## Purpose
 Introducing a comprehensive delivery app, we aim to provide a seamless experience, allowing users to order from diverse stores, request personal drivers for delivery services, and shop effortlessly in both Arabic and English. Our commitment extends to ensuring secure payments, reliable driver networks, and a user-friendly mobile application tailored to the local market.
