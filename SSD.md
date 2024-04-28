@@ -1,3 +1,21 @@
+# table of content 
+1.[Introduction](#Introduction )
+
+2.[System Architecture](#System-Architecture)
+
+3.[Design Patterns and Principles](#Context)
+
+4.[Requirements](#Requirements)
+
+5.[Quality Attributes](#Quality-Attributes)
+
+6.[Assumptions](#Assumptions)
+
+7.[Use Case Diagram ](#Use-Case-Diagram )
+
+8.[ Use Case Table](#Use-Case-Table)
+ 
+9.[Assumptions](#Assumptions)
 # 1.Introduction:
 ## Purpose
 Introducing a comprehensive delivery app, we aim to provide a seamless experience, allowing users to order from diverse stores, request personal drivers for delivery services, and shop effortlessly in both Arabic and English. Our commitment extends to ensuring secure payments, reliable driver networks, and a user-friendly mobile application tailored to the local market.
@@ -95,7 +113,7 @@ The Item class represents a product or service offered by the system. It has the
 * itemQuantity: The quantity of the item available.
 These classes are related to each other in various ways. For example, a Customer can place an Order and make a Payment using their accountBalance. An Order can contain multiple CartItems, which are associated with Items. The Item class is used to represent the products or services offered by the system, which can be added to a Cart and purchased through an Order.
 
-## Design Patterns and Principles
+# Design Patterns and Principles
 
 * Singleton Pattern: This pattern ensures that a class has only one instance and provides a global point of access to it. It is useful when we need to ensure that only one object of a particular class is created.
 
