@@ -30,8 +30,6 @@ Facilitating a seamless and efficient experience, the application offers a Multi
 ## Conceptual Class Diagram
 ![](https://github.com/Ghaidaa19/mab3oot/blob/main/FinalClassDiagram.png)
 
-## Components and Interactions
-
 ### User Class
 The User class represents a general user of the system, which can include customers, drivers, or store owners. It has the following attributes:
 
@@ -97,27 +95,16 @@ These classes are related to each other in various ways. For example, a Customer
 
 # Design Patterns and Principles
 
-* Singleton Pattern: This pattern ensures that a class has only one instance and provides a global point of access to it. It is useful when we need to ensure that only one object of a particular class is created.
-
-* Factory Pattern: This pattern provides an interface for creating objects in a superclass, but allows subclasses to alter the type of objects that will be created. It is useful when we need to create objects of different types based on certain conditions.
-
-* Observer Pattern: This pattern defines a one-to-many dependency between objects so that when one object changes state, all its dependents are notified and updated automatically. It is useful when we need to implement event handling or publish-subscribe systems.
-
-* Decorator Pattern: This pattern allows us to add new behavior to objects by placing them inside special wrapper objects that contain the new behavior. It is useful when we need to extend or modify the functionality of an object without changing its code.
-
-* Strategy Pattern: This pattern defines a family of algorithms, encapsulates each one, and makes them interchangeable. It is useful when we need to choose an algorithm dynamically at runtime.
+* Factory Method Pattern: This pattern can be used to create objects of the User, Customer, Order, Payment, Cart, and Item classes. The factory method can take the necessary parameters and return an object of the corresponding class. This will encapsulate the object creation process and make the code more modular and easier to maintain.
 
 ## Design Principles
+* Factory Method Pattern
+This pattern can be used to create objects of the User, Customer, Order, Payment, Cart, and Item classes. The factory method can take the necessary parameters and return an object of the corresponding class. This will encapsulate the object creation process and make the code more modular and easier to maintain.
 
-* Single Responsibility Principle (SRP): This principle states that a class should have only one reason to change. It is useful when we need to ensure that a class is focused on a single task.
+* Decorator Pattern
+This pattern can be used to add functionality to the Item class. For example, you might want to add a discount to a particular item in the cart. Instead of modifying the Item class, you can create a decorator class that wraps the Item object and adds the discount functionality.
 
-* Open-Closed Principle (OCP): This principle states that a class should be open for extension but closed for modification. It is useful when we need to add new functionality to a class without changing its code.
-
-* Liskov Substitution Principle (LSP): This principle states that objects of a superclass should be replaceable with objects of its subclasses without affecting the correctness of the program. It is useful when we need to ensure that inheritance is used correctly.
-
-* Interface Segregation Principle (ISP): This principle states that clients should not be forced to depend on interfaces they do not use. It is useful when we need to ensure that interfaces are focused on a single task.
-
-* Dependency Inversion Principle (DIP): This principle states that high-level modules should not depend on low-level modules. Both should depend on abstractions. It is useful when we need to ensure that dependencies are managed correctly.
+* Observer Pattern
 
 
 
