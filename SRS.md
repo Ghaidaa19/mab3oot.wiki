@@ -245,25 +245,6 @@ Currently, there is a need in Jordan for a dependable and efficient on-demand pe
 1. Account Management for Drivers:**
      1. Provide account management features for drivers including checking balances, tracking orders, and viewing service ratings.
 
-## Assumptions
-Introducing a comprehensive delivery app, we aim to provide a seamless experience, allowing users to order from diverse stores, request personal drivers for delivery services, and shop effortlessly in both Arabic and English. Our commitment extends to ensuring secure payments, reliable driver networks, and a user-friendly mobile application tailored to the local market.
-
-•To offer an app that delivers everything from all types of stores and restaurants across all areas in Jordan. 
-
-•To ensure the delivery of any item to anyone, in any condition.
-
-•Enable users to request personal drivers for shopping, item pickup, and package delivery with a few simple taps on their smartphones.
-
-•Enable customers to shop from the comfort of their homes as if they were personally picking out items from their resolute shopper.
-
-•Ensure the app is available in both Arabic and English languages.
-
-•Implement a secure and transparent payment system.
-
-•Build a reliable network of drivers to fulfill customer requests efficiently.
-
-•Develop and launch a user-friendly mobile application tailored to the Jordanian market.
-
 
 
 
