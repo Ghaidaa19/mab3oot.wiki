@@ -121,50 +121,23 @@ You can download datasets as instructed in the original SSD project github site.
 
 ## Dependencies
 
-BANKS/Connect Customer API
-{
-    "1cb1126d-360d-412d-a74f-985414f57ea3": {
-        "status": "VOLLSTAENDIG",
-        "aktivesSicherheitsverfahren": {
-            "kodierung": 1,
-            "name": "Mock-TAN",
-            "hinweis": "Mock-TAN"
-        },
-        "aktualisierungszeitpunkt": "2016-06-10 17:17:40",
-        "timeout": "2016-12-24 13:37:42",
-        "bankprodukte": [],
-        "sync": false,
-        "tanMedien": [{
-            "gueltigVon": "2016-06-03 17:17:41",
-            "gueltigBis": "2016-06-03 17:17:41",
-            "name": "Mobil",
-            "medienklasse": "MOBIL"
-        }],
-        "sicherheitsverfahren": [{
-                "kodierung": 2,
-                "name": "mTAN",
-                "hinweis": "mTAN"
-            },
-            {
-                "kodierung": 1,
-                "name": "Mock-TAN",
-                "hinweis": "Mock-TAN"
-            }
-        ],
-        "messages": [{
-            "level": "INFO",
-            "code": "BA3010",
-            "message": "SCA benötigt",
-            "details": "Bitte wählen Sie eine SCA-Methode aus"
-        }],
-        "relations": [{
-            "rel": "set_method",
-            "href": "https://banksapi.io/v2/customer/consent/1345340218050910215PSDDE-BAFIN-152070CO4960JJ"
-        }]
-    }
-}
+BANKS/Connect Customer API:
+The APIs are created according to the [REST](https://docs.banksapi.de/#rest) paradigm with respect to the architectural style [HATEOAS](https://docs.banksapi.de/#hateoas). Because of the addressing logic shifted to the server, it is possible to extend the API organically without causing breaks for the callers.
 
+If a modification cannot be implemented in a downward-compatible manner, previous versions of the interface are provided in parallel as required over a reasonable transition period.
 
+The interface is always called via HTTPS encryption. We currently offer JSON as a data exchange format, but if required, an extension by further formats in the future is not excluded.
+Authentication
+Authentication is a very important topic, but in the end it is only a means to an end. Therefore, we avoid this topic in our [Quickstart guide](https://docs.banksapi.de/#quick-start) as far as possible without bothering you. So you can concentrate on the core of your requirement and move the details to a little later.
+
+With BANKSapi BANKS/Connect there are generally three types of authentication:
+
+Authentication as [client](https://docs.banksapi.de/#client) via OAuth 2.0 client token
+Authentication as [user](https://docs.banksapi.de/#user) via OAuth 2.0 user token
+Authentication with the bank or service provider using [encrypted](https://docs.banksapi.de/#encryption) provider credentials
+Furthermore, the BANKSapi Auth API has its own admin client with which you can create and manage users.
+
+Which form of authentication is used when, can be found at the appropriate place in the sub-API documentation As a general rule, every inquiry is to BANKSapi BANKS/Connect in the context of a client. This is already sufficient for a few, e.g. for the provider query. The entire functionality is developed by BANKSapi Banks/Connect using a user token and a few bank access points.
 
 
 
