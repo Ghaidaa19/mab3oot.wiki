@@ -30,7 +30,14 @@ Facilitating a seamless and efficient experience, the application offers a Multi
 ## Component Diagram
 ![](https://github.com/Ghaidaa19/mab3oot/blob/main/Untitled%20Diagram2.drawio.png)
 
+
+
 ## Class Diagram
+![](https://github.com/Ghaidaa19/mab3oot/blob/main/FinalClassDiagram.png)
+
+
+## Sequence Diagram
+
 
 ### User Class
 The User class represents a general user of the system, which can include customers, drivers, or store owners. It has the following attributes:
