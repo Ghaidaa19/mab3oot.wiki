@@ -130,28 +130,8 @@ This pattern can be used to add functionality to the Item class. For example, yo
 
 
 ## Dependencies
+Maps API:
+Google Maps API can be utilized in the project to provide geolocation features such as displaying company branches, ATMs, and offering navigation directions to users. This API helps enhance the user experience by delivering accurate and up-to-date information about nearby locations and services.
 
-BANKS/Connect Customer API:
-The APIs are created according to the REST paradigm with respect to the architectural style HATEOAS. Because of the addressing logic shifted to the server, it is possible to extend the API organically without causing breaks for the callers.
-
-If a modification cannot be implemented in a downward-compatible manner, previous versions of the interface are provided in parallel as required over a reasonable transition period.
-
-The interface is always called via HTTPS encryption. We currently offer JSON as a data exchange format, but if required, an extension by further formats in the future is not excluded.
-Authentication:
-Authentication is a very important topic, but in the end it is only a means to an end. Therefore, we avoid this topic in our Quickstart guideas far as possible without bothering you. So you can concentrate on the core of your requirement and move the details to a little later.
-
-With BANKSapi BANKS/Connect there are generally three types of authentication:
-
-Authentication as client via OAuth 2.0 client token
-Authentication as user via OAuth 2.0 user token
-Authentication with the bank or service provider using encrypted provider credentials
-Furthermore, the BANKSapi Auth API has its own admin client with which you can create and manage users.
-
-Which form of authentication is used when, can be found at the appropriate place in the sub-API documentation As a general rule, every inquiry is to BANKSapi BANKS/Connect in the context of a client. This is already sufficient for a few, e.g. for the provider query. The entire functionality is developed by BANKSapi Banks/Connect using a user token and a few bank access points.
-
-
-
-
-
-
-
+Bank API:
+Using a bank API in the project can facilitate the payment and financial transactions within the application. This interface can allow users to perform operations such as checking balances, executing transactions, and transferring funds easily and quickly. For example, in an e-commerce application, users can use the bank API to complete online purchases securely, using their bank accounts or credit cards. The interface is used to provide a reliable and convenient means for users to manage payments and financial transactions within the application.
