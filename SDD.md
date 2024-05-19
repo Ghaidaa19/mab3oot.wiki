@@ -142,6 +142,7 @@ This pattern can be used to add functionality to the Item class. For example, yo
 ### PickUp:
 ![](https://github.com/Ghaidaa19/mab3oot/blob/main/Screenshot%202024-05-19%20221505.png)
 ![](https://github.com/Ghaidaa19/mab3oot/blob/main/Screenshot%202024-05-19%20221538.png)
+![](https://github.com/Ghaidaa19/mab3oot/blob/main/Screenshot%202024-05-19%20221640.png)
 
 ## Dependencies
 Maps API:
