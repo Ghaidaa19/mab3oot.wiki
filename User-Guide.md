@@ -39,3 +39,39 @@ The primary target audience for the user guide includes:
 1. How do I find a specific delivery driver?
 
  Utilize the search function within the app to find a specific delivery driver by entering their name, vehicle type, or location. Alternatively, you can browse through a list of available drivers and filter by vehicle type or availability.
+
+## Tips and Best Practices
+### Keep Your Information Updated: 
+Ensure your personal details, including contact information and any relevant delivery preferences, are current. This helps drivers provide better service and ensures you receive important notifications regarding your deliveries.
+
+### Prepare for Your Delivery: 
+Before your delivery arrives, make sure to prepare any necessary instructions or access details for the driver. This can help streamline the delivery process and ensure a smooth experience for both you and the driver.
+
+### Be Considerate with Order Changes: 
+If you need to cancel or modify an order, do so as early as possible to avoid inconvenience to the driver and other customers. This helps maintain an efficient delivery schedule and ensures timely service for everyone.
+
+## User Permissions and Security:
+1. Customers:
+
+Place Orders: Customers can search for delivery drivers, view available delivery slots, and place, modify, or cancel orders.
+
+View Order History: Customers can access their order history and any associated details or notes.
+
+Receive Notifications: Customers receive notifications about order confirmations, cancellations, and any relevant updates.
+
+2. Drivers:
+
+View Customer Information: Drivers can access customer profiles, order histories, and any special delivery instructions.
+
+Manage Orders: Drivers can view, accept, reschedule, or cancel orders. They can also send notifications to customers.
+
+## Support and Contact Info:
+### Email Support:
+
+Reach out to our support team via email at [support@gmail.com](mailto:support@gmail.com). We aim to respond to all inquiries promptly during our business hours. Phone Support:06 45855855
+
+### Business Hours:
+
+-Sunday to Saturday: 8:00 AM to 6:00 PM (local time)
+
+-Friday: Closed
