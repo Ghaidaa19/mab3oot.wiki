@@ -37,6 +37,8 @@ Facilitating a seamless and efficient experience, the application offers a Multi
 
 
 ## Sequence Diagram
+![](https://github.com/Ghaidaa19/mab3oot/blob/main/Untitled%20Diagram.png)
+
 
 
 ### User Class
