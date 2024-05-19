@@ -132,7 +132,7 @@ Currently, there is a need in Jordan for a dependable and efficient on-demand pe
 
 
 
-## Requirements 
+## Functional Requirements 
 1. The system shall allow the user to log in or sign up.
    1. If the user already has an account, the system shall allow the user to log in.
        1. The system shall allow the user to log in using Google/ Facebook.
@@ -196,36 +196,107 @@ Currently, there is a need in Jordan for a dependable and efficient on-demand pe
 
 ## Quality Attributes
 1. Login and Registration Experience:**
-     1. Provide multiple login options including Google/Facebook/Twitter accounts.
-     1. Seamless and straightforward login process, allowing users to choose their preferred method.
+    1. Provide multiple login options including Google/Facebook/Twitter accounts.
+    1. Seamless and straightforward login process, allowing users to choose their preferred method.
 
 1. Account Management:**
-     1. Ability to update and manage account information easily.
-     1. Password reset option for users who forget their passwords.
+    1. Ability to update and manage account information easily.
+    1. Password reset option for users who forget their passwords.
 
 1. Customer Experience:**
-     1. User-friendly and intuitive interface for customers.
-     1. Advanced search feature for customers to easily find locations and products.
-     1. Clear information about service costs and delivery prices.
+    1. User-friendly and intuitive interface for customers.
+    1. Advanced search feature for customers to easily find locations and products.
+    1. Clear information about service costs and delivery prices.
 
 1. Ordering Experience:**
-     1.  Simple and direct ordering process, allowing customers to add and modify items to their cart easily.
-     1.  Multiple payment options including cash and online payment.
+    1.  Simple and direct ordering process, allowing customers to add and modify items to their cart easily.
+    1.  Multiple payment options including cash and online payment.
 
 1. Store Experience:**
-     1. Provide a comprehensive view of all available categories and items.
-     1. Display the best available prices to customers, optimizing decision-making.
+    1. Provide a comprehensive view of all available categories and items.
+    1. Display the best available prices to customers, optimizing decision-making.
 
 1. Order Management and Rating:**
-     1. Provide up-to-date and accurate information about order status and service ratings.
-     1. Facilitate order cancellation and enable customers to provide feedback on service quality.
+    1. Provide up-to-date and accurate information about order status and service ratings.
+    1. Facilitate order cancellation and enable customers to provide feedback on service quality.
 
 1. Driver Experience:**
-     1. Easy and efficient registration and qualification procedures for potential drivers.
-     1. Provide a dedicated user interface for drivers to efficiently receive and execute orders.
+    1. Easy and efficient registration and qualification procedures for potential drivers.
+    1. Provide a dedicated user interface for drivers to efficiently receive and execute orders.
 
 1. Account Management for Drivers:**
-     1. Provide account management features for drivers including checking balances, tracking orders, and viewing service ratings.
+    1. Provide account management features for drivers including checking balances, tracking orders, and viewing service ratings.
+
+## Constraints
+
+### Technical Constraints
+
+1. Integration with External Services:
+   OAuth Integration: Integration with Google, Facebook, and Twitter for user authentication requires compliance with their specific APIs and security protocols.
+    1.  Payment Gateways: Secure integration with payment gateways for online payments.
+ Scalability:
+  
+    1.  The system must handle a large number of concurrent users, especially during peak times.
+
+1.  Data Security:
+    1. Secure storage and transmission of user data, including passwords, personal information, and payment details.
+    1.  Compliance with data protection regulations such as GDPR or CCPA.
+
+1.  Real-Time Features:
+    1. Real-time tracking of orders and live updating of order status requires robust and efficient backend infrastructure.
+    1.  Real-time communication between customers and drivers.
+
+### Operational Constraints
+
+1.  User Verification:
+    1.  Efficient and reliable methods for verifying user phone numbers and emails.
+    1.  Verification process for drivers, including qualifications and background checks.
+
+1.  Geographical Coverage:
+    1. Ensuring accurate location services and map integration for various regions.
+    1.  Availability of drivers in different locations to meet customer demand.
+
+### User Experience Constraints
+
+1.  User Interface (UI) Design:
+    1. Designing an intuitive and user-friendly interface for both customers and drivers.
+    1.  Providing seamless navigation between different features and sections of the application.
+
+1.  Multilingual Support:
+    1.  Supporting multiple languages if the application targets a diverse user base.
+
+### Legal and Compliance Constraints
+
+1.  Regulatory Compliance:
+    1.  Ensuring that the application complies with local laws and regulations related to delivery services and employment.
+
+1.  Contracts and Agreements:
+    1.  Clear terms of service and privacy policies that users must agree to.
+
+### Performance Constraints
+
+1.  Response Time:
+    1.  Ensuring low latency in user interactions, especially for real-time updates and search functionalities.
+
+1.  Load Testing:
+    1.  Regular testing to ensure the system performs well under heavy load.
+
+### Development Constraints
+
+1.  Timeline and Budget:
+    1.  Meeting project deadlines and staying within budget while ensuring all features are implemented and tested thoroughly.
+1.  Resource Availability:
+    1.  Availability of skilled developers, testers, and project managers.
+
+### Maintenance Constraints
+
+1.  Updates and Upgrades:
+    1.  Regular updates to add new features, fix bugs, and improve security.
+    1.  Backward compatibility with older versions of the application.
+
+1.  Support and Troubleshooting:
+    1.  Providing timely customer support for issues and queries.
+
 
 ## Assumptions
 Introducing a comprehensive delivery app, we aim to provide a seamless experience, allowing users to order from diverse stores, request personal drivers for delivery services, and shop effortlessly in both Arabic and English. Our commitment extends to ensuring secure payments, reliable driver networks, and a user-friendly mobile application tailored to the local market.
@@ -245,6 +316,78 @@ Introducing a comprehensive delivery app, we aim to provide a seamless experienc
 •Build a reliable network of drivers to fulfill customer requests efficiently.
 
 •Develop and launch a user-friendly mobile application tailored to the Jordanian market.
+
+## Initial Project Plan
+### Initial Project Plan for a Student Graduation Project
+
+### Phase 1: Preparation and Planning (1 weeks)
+
+1. Requirements Gathering and Analysis:
+    1.  Meet with supervisors and stakeholders to understand detailed requirements.
+    1.  Document the requirements in an organized and detailed manner.
+
+1. Project Feasibility Analysis:
+    1.  Conduct a cost-benefit analysis.
+    1.  Identify potential risks and develop mitigation plans.
+
+3. **Team Formation:**
+   - Define and assign roles and responsibilities among team members.
+   - Organize a kickoff meeting to clarify goals and the project plan.
+
+### Phase 2: Design (1 weeks)
+
+1. User Interface (UI/UX) Design:
+    1.  Create wireframes and prototypes using design tools (e.g., Figma, Sketch).
+    1.  Design the user experience to ensure ease of use.
+    1.  Review designs with supervisors for feedback.
+
+1. System and Infrastructure Design:
+    1.  Define the back-end and front-end architecture.
+    1.  Design the database schema using tools like MySQL or MongoDB.
+    1.  Define security and integration requirements.
+
+### Phase 3: Development (8-10 weeks)
+
+1. Front-End Development:
+    1.  Use technologies such as HTML, CSS, JavaScript (and frameworks like React or Angular).
+    1.  Develop the registration and login pages.
+    1.  Develop user interfaces for both customers and drivers.
+
+1. Back-End Development:
+    1.  Set up databases.
+    1.  Develop APIs using Node.js, Django, or other frameworks.
+    1.  Integrate payment systems and identity verification services.
+
+1. Third-Party Integration:
+    1.  Integrate OAuth for Google, Facebook, and Twitter login.
+    1.  Integrate payment services such as PayPal or Stripe.
+
+1. Unit Testing:
+    1.  Conduct unit testing for each component using tools like Jest or Mocha.
+    1.  Ensure each unit functions correctly before integration.
+
+### Phase 4: Testing (1 weeks)
+
+1. System Testing:
+    1.  Conduct comprehensive testing to ensure all components work together correctly.
+    1.  Perform load testing using tools like JMeter to assess system performance.
+    1.  Conduct security testing to ensure data protection.
+
+1. Bug Fixing:
+    1.  Identify and fix bugs discovered during testing.
+    1.  Perform regression testing to verify bug fixes.
+
+
+### Estimated Timeline
+
+| Phase               | Duration       |
+|---------------------|----------------|
+| Preparation and Planning | 1 weeks    |
+| Design              | 1 weeks      |
+| Development         | 8-10 weeks    |
+| Testing             | 1 weeks      |
+
+
 
 
 
