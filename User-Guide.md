@@ -16,7 +16,17 @@ The primary target audience for the user guide includes:
 ## User Interface Overview:
 
 ![](https://github.com/Ghaidaa19/mab3oot/blob/main/1.png)
-
+1. The welcome phrase
+1. Shopping Basket
+1. Search Box
+1. Filtter Boxs
+1. Account Castumer 
+1. Dry tracking
+1. Send Item Box
+1. Home Button 
+1. Orders Button 
+1. Natefication Button
+1. Account Button  
 ## Features and Functionality:
 ### start loading page:
 
