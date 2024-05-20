@@ -137,6 +137,19 @@ The primary target audience for the user guide includes:
 * Payment Details: The screen displays the payment details, including the delivery fee (JOD 1.990), tax and services (JOD 0.990), and the grand total (JOD 10.960).
 * Receipt PDF: The screen provides an option to view or download the receipt in PDF format.
 
+![](https://github.com/Ghaidaa19/mab3oot/blob/main/14.png)
+
+* Display notifications: The system should display notifications to the user in a clear and readable format.
+* Notification time: Each notification should include a timestamp indicating when it was received.
+* Notification types: The system should differentiate between different types of notifications, such as "Lost Wedding" and "Lost West."
+* Partial text display: The system should display as much of the notification text as possible, even if the notification is truncated due to space limitations.
+* Scrolling functionality: If there are more notifications than can be displayed on the screen at once, the system should provide a way for the user to scroll through them.
+* Notification filtering: The system should allow the user to filter notifications by time, such as displaying only notifications from "Last Wednesday" or from the current day.
+* Notification clearing: The system should provide a way for the user to clear notifications from the screen.
+* Notification count: The system should display a count of the total number of notifications.
+* Accessibility: The system should ensure that the notifications are accessible to all users, including those with visual or motor impairments.
+
+
 ## Troubleshooting and FAQs:
 الاسئلة الاكثر تكرار
 1.How do I register for an account? To register for an account
