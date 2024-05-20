@@ -47,6 +47,11 @@ The primary target audience for the user guide includes:
 * Location Data Usage: Google uses various types of location information to enhance the helpfulness of their services and products, including GPS and sensor data, IP addresses, Google service activity, and nearby devices or access points. 
 * Location Data Settings: Users can manage their location settings, such as enabling or disabling location services on their Android device, turning on Location History, and controlling Web & App Activity settings, which may include location information.
 
+### welcome screen :
+* Welcome message: The screen displays a personalized welcome message for Mohammad, making him feel valued and acknowledged.
+* Service introduction: The screen introduces Mab3oot's primary service - delivering a wide range of products straight to the user's doorstep. This includes groceries and favorite meals, as well as other unspecified items.
+* Navigation prompt: The "(Swipe to Continue/Skip)" prompt at the end suggests that there is more information to explore or skip, inviting the user to interact with the app and discover more features.
+
 ## Troubleshooting and FAQs:
 الاسئلة الاكثر تكرار
 1.How do I register for an account? To register for an account
