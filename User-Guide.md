@@ -19,6 +19,7 @@ The primary target audience for the user guide includes:
 كيف استخدم  اي اشي بالتطبيق 
 
 ## Troubleshooting and FAQs:
+الاسئلة الاكثر تكرار
 1.How do I register for an account? To register for an account
    1. install the Application
    1. press on sign up
