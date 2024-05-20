@@ -17,7 +17,9 @@ The primary target audience for the user guide includes:
 ![](https://github.com/Ghaidaa19/mab3oot/blob/main/1.png)
 
 ## Features and Functionality:
-كيف استخدم  اي اشي بالتطبيق 
+### start loading page:
+![](https://github.com/Ghaidaa19/mab3oot/blob/main/1.png)
+### login option:
 
 ## Troubleshooting and FAQs:
 الاسئلة الاكثر تكرار
