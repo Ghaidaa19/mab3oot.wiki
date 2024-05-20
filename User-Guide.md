@@ -121,6 +121,21 @@ The primary target audience for the user guide includes:
 * View on Map: This functionality allows you to view the location of the driver on a map.
 * Currency Conversion: The application also provides currency conversion rates for 30D, KC, and KG.
 
+![](https://github.com/Ghaidaa19/mab3oot/blob/main/13.png)
+
+* Order Details: The screen displays the order details, including the order number (#1122331), the restaurant name (Kiwi Juices and Smoothies), and the order status (✓ Order Delivered).
+* Order Items: The screen lists the items included in the order, which are:
+* * Big Mac Chicken Meal
+* * Medium Sprite
+* * Large Fries
+* * Extra Pickles
+* * Extra Sauce
+* * Hanging tomatoes (48 pieces)
+* * Red pomegranate (48 pieces)
+* Delivery Address: The screen displays the delivery address, which is the customer's home address on King Abdulloh Street.
+* Order Summary: The screen provides a summary of the order, including the number of items (3) and the subtotal (JOD 3.990).
+* Payment Details: The screen displays the payment details, including the delivery fee (JOD 1.990), tax and services (JOD 0.990), and the grand total (JOD 10.960).
+* Receipt PDF: The screen provides an option to view or download the receipt in PDF format.
 
 ## Troubleshooting and FAQs:
 الاسئلة الاكثر تكرار
