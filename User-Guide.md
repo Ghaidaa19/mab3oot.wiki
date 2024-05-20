@@ -21,7 +21,12 @@ The primary target audience for the user guide includes:
 ![](https://github.com/Ghaidaa19/mab3oot/blob/main/1.png)
 ### login option:
 ![](https://github.com/Ghaidaa19/mab3oot/blob/main/2.png)
-Phone Number Login: You can log in to your Mab3oot account by entering your phone number and password associated with your account. Forgot Password: If you have forgotten your password, you can use this option to recover it by providing your phone number. Google Login: You can also log in using your Google account by clicking the "G Login with Google" button. Facebook Login: Alternatively, you can log in using your Facebook account by clicking the "f Login with Facebook" button. Create New Account: If you don't have a Mab3oot account yet, you can create one by clicking the "Create New Account" button.
+
+* Phone Number Login: You can log in to your Mab3oot account by entering your phone number and password associated with your account. 
+* Forgot Password: If you have forgotten your password, you can use this option to recover it by providing your phone number. 
+* Google Login: You can also log in using your Google account by clicking the "G Login with Google" button. 
+* Facebook Login: Alternatively, you can log in using your Facebook account by clicking the "f Login with Facebook" button. 
+* Create New Account: If you don't have a Mab3oot account yet, you can create one by clicking the "Create New Account" button.
 ### create new account :
 
 ## Troubleshooting and FAQs:
