@@ -36,6 +36,16 @@ The primary target audience for the user guide includes:
 * Agree to Terms & Conditions: You must acknowledge that you have read and agreed to the Terms & Conditions and Private Policy of the platform by checking the box.
 * Create Account: After filling in all the required fields and agreeing to the Terms & Conditions, you can create your new account by clicking the "Create Account" button.
 ### policy:
+![](https://github.com/Ghaidaa19/mab3oot/blob/main/4.png)
+* Privacy Policy Information: This page provides information about Google's privacy policy, explaining the types of information that the company collects as users interact with their services. 
+* Personalized Services: Google collects information to provide better services to all users, including basic information like language preference and more complex data like relevant search results, ads, and social connections. 
+* Anonymous and Personal Information Collection: When users are not signed in to a Google Account, the company stores collected information with unique identifiers tied to the browser, application, or device. 
+
+* When users are signed in, Google stores the information with their Google Account, treating it as personal information. 
+* Location Information Collection: Google collects location information when users utilize their services, enabling features like driving directions, local search results, and location-based ads. 
+* The types of location data collected and the duration of storage depend on the user's device and account settings. 
+* Location Data Usage: Google uses various types of location information to enhance the helpfulness of their services and products, including GPS and sensor data, IP addresses, Google service activity, and nearby devices or access points. 
+* Location Data Settings: Users can manage their location settings, such as enabling or disabling location services on their Android device, turning on Location History, and controlling Web & App Activity settings, which may include location information.
 
 ## Troubleshooting and FAQs:
 الاسئلة الاكثر تكرار
