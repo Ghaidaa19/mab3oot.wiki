@@ -16,17 +16,7 @@ The primary target audience for the user guide includes:
 ## User Interface Overview:
 
 ![](https://github.com/Ghaidaa19/mab3oot/blob/main/1.png)
-1. The welcome phrase
-1. Shopping Basket
-1. Search Box
-1. Filtter Boxs
-1. Account Castumer 
-1. Dry tracking
-1. Send Item Box
-1. Home Button 
-1. Orders Button 
-1. Natefication Button
-1. Account Button  
+
 ## Features and Functionality:
 ### start loading page:
 
@@ -158,6 +148,16 @@ The primary target audience for the user guide includes:
 * Notification clearing: The system should provide a way for the user to clear notifications from the screen.
 * Notification count: The system should display a count of the total number of notifications.
 * Accessibility: The system should ensure that the notifications are accessible to all users, including those with visual or motor impairments.
+
+![](https://github.com/Ghaidaa19/mab3oot/blob/main/15.png)
+
+* Additional Info: This section requires the user to provide additional information to complete the driver account creation process.
+* Car Make: This field is for the user to input the make or manufacturer of their car.
+* Add A Profile Image: This feature allows the user to upload a profile image for their driver account.
+* Car Model: This field is for the user to input the model of their car.
+* Mode: This field is not clear from the context, but it might be for the user to specify the mode of operation or type of service they will provide as a driver.
+* Year: This field is for the user to input the year their car was manufactured. There is an option to select a year from a dropdown menu.
+* Driver's License: This feature allows the user to upload a copy of their driver's license. The user can click to upload or drag and drop the file. The maximum file size allowed is 25 MB.
 
 
 ## Troubleshooting and FAQs:
