@@ -159,6 +159,13 @@ The primary target audience for the user guide includes:
 * Year: This field is for the user to input the year their car was manufactured. There is an option to select a year from a dropdown menu.
 * Driver's License: This feature allows the user to upload a copy of their driver's license. The user can click to upload or drag and drop the file. The maximum file size allowed is 25 MB.
 
+![](https://github.com/Ghaidaa19/mab3oot/blob/main/16.png)
+
+* View Personal Information: The user can see their current personal information, including their first name (Adeeb), last name (Shaban), email address ([adeeb@gmail.com](mailto:adeeb@gmail.com)), and the time (9:41).
+* Change First Name: The user can modify their first name by clicking or tapping on the "Change" link next to the "First Name" field.
+* Change Last Name: The user can modify their last name by clicking or tapping on the "Change" link next to the "Last Name" field.
+* Change Email Address: The user can modify their email address by clicking or tapping on the "Change" link next to the "Email Address" field.
+* Change Password: The user can change their password by clicking or tapping on the "Change" link next to the "Password" field.
 
 ## Troubleshooting and FAQs:
 الاسئلة الاكثر تكرار
