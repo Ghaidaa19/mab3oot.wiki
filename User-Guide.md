@@ -86,13 +86,22 @@ The primary target audience for the user guide includes:
 * Filtering: The screen has three tabs: "Orders", "Delivery Orders", and "Pickup Orders". These tabs likely allow the user to filter the order list by type (all orders, delivery orders, or pickup orders).
 * Order Count: The screen displays the total number of orders (4) and the number of orders with a specific status (2, likely referring to the number of orders that are "Order Delivered").
 * Real-time Updates: The timestamp "9:41" suggests that the screen may update in real-time, reflecting changes to the order status or new orders as they are received.
-
+![](https://github.com/Ghaidaa19/mab3oot/blob/main/11.png)
 * Order Placement: You can place an order by selecting items from the menu. In this case, you have ordered a "Big Mac Chicken Meal" with extra pickles and sauce, a medium Sprite, large fries, 48 pieces of Hanging Tomatoes, and a Red Pomegranate.
 * Order Status: The system displays the current status of your order, which is "Order Being Prepared".
 * Item Customization: You can customize your order by specifying extra toppings or ingredients. For example, you have requested "Extra Pickles" and "Extra Sauce" for your Big Mac Chicken Meal.
 * Delivery Information: The system displays the delivery address, which is your home address on King Abdullah I Street.
 * Payment Information: The system shows the total cost of your order, which includes the subtotal, delivery charges, tax, and services fees. The total cost of this order is JOD 10.960.
 * Order Number: Each order is assigned a unique order number for tracking and reference purposes. In this case, the order number is #1122331.
+
+* Order Management: This includes the order number (#1122331), the name of the restaurant (Kiwi Juices and Smoothies), and the status of the order (Order in Delivery).
+* Driver Information: The name of the driver responsible for delivering the order is Adeeb Shaban.
+* Order Details: This includes the required items for the order. In this case, it's a Big Mac Chicken Meal, a medium-sized Sprite, large fries, extra pickles, extra sauce, 48 pieces of hanging tomatoes, and one red pomegranate.
+* Delivery Address: The address where the order will be delivered is on King Abdulch Street.
+* Cost Summary: This includes the subtotal of the order (JOD 7.980), delivery charges (JOD 1.990), and tax & services (JOD 0.990), with the grand total being JOD 10.960.
+* View on Map: This functionality allows you to view the location of the driver on a map.
+* Currency Conversion: The application also provides currency conversion rates for 30D, KC, and KG.
+
 
 ## Troubleshooting and FAQs:
 الاسئلة الاكثر تكرار
