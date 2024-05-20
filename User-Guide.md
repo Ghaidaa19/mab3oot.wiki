@@ -15,17 +15,6 @@ The primary target audience for the user guide includes:
 
 ## User Interface Overview:
 ![](https://github.com/Ghaidaa19/mab3oot/blob/main/1.png)
-1. A welcome sentence
-1. shopping basket
-1. Search box
-1. Filter boxes
-1. Account User 
-1. Drive tracking
-1. Send Item box
-1. Home Potton 
-1. Order Potton 
-1. Natefiction Potton 
-1. My Account 
 
 ## Features and Functionality:
 ### start loading page:
@@ -104,7 +93,7 @@ The primary target audience for the user guide includes:
 * Delivery Information: The system displays the delivery address, which is your home address on King Abdullah I Street.
 * Payment Information: The system shows the total cost of your order, which includes the subtotal, delivery charges, tax, and services fees. The total cost of this order is JOD 10.960.
 * Order Number: Each order is assigned a unique order number for tracking and reference purposes. In this case, the order number is #1122331.
-
+![](https://github.com/Ghaidaa19/mab3oot/blob/main/12.png)
 * Order Management: This includes the order number (#1122331), the name of the restaurant (Kiwi Juices and Smoothies), and the status of the order (Order in Delivery).
 * Driver Information: The name of the driver responsible for delivering the order is Adeeb Shaban.
 * Order Details: This includes the required items for the order. In this case, it's a Big Mac Chicken Meal, a medium-sized Sprite, large fries, extra pickles, extra sauce, 48 pieces of hanging tomatoes, and one red pomegranate.
