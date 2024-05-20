@@ -14,12 +14,16 @@ The primary target audience for the user guide includes:
 1. Drivers: Individuals who use the application to fulfill delivery requests. The guide will assist them in managing their delivery schedules, accepting orders, navigating to delivery locations, and utilizing any additional tools provided by the application.
 
 ## User Interface Overview:
+
 ![](https://github.com/Ghaidaa19/mab3oot/blob/main/1.png)
 
 ## Features and Functionality:
 ### start loading page:
+
 ![](https://github.com/Ghaidaa19/mab3oot/blob/main/1.png)
+
 ### login option:
+
 ![](https://github.com/Ghaidaa19/mab3oot/blob/main/2.png)
 
 * Phone Number Login: You can log in to your Mab3oot account by entering your phone number and password associated with your account. 
@@ -28,6 +32,7 @@ The primary target audience for the user guide includes:
 * Facebook Login: Alternatively, you can log in using your Facebook account by clicking the "f Login with Facebook" button. 
 * Create New Account: If you don't have a Mab3oot account yet, you can create one by clicking the "Create New Account" button.
 ### create new account :
+
 ![](https://github.com/Ghaidaa19/mab3oot/blob/main/3.png)
 
 * Select User Role: You can choose to create a new account as a Customer or a Driver.
@@ -36,7 +41,9 @@ The primary target audience for the user guide includes:
 * Agree to Terms & Conditions: You must acknowledge that you have read and agreed to the Terms & Conditions and Private Policy of the platform by checking the box.
 * Create Account: After filling in all the required fields and agreeing to the Terms & Conditions, you can create your new account by clicking the "Create Account" button.
 ### policy:
+
 ![](https://github.com/Ghaidaa19/mab3oot/blob/main/4.png)
+
 * Privacy Policy Information: This page provides information about Google's privacy policy, explaining the types of information that the company collects as users interact with their services. 
 * Personalized Services: Google collects information to provide better services to all users, including basic information like language preference and more complex data like relevant search results, ads, and social connections. 
 * Anonymous and Personal Information Collection: When users are not signed in to a Google Account, the company stores collected information with unique identifiers tied to the browser, application, or device. 
@@ -48,7 +55,9 @@ The primary target audience for the user guide includes:
 * Location Data Settings: Users can manage their location settings, such as enabling or disabling location services on their Android device, turning on Location History, and controlling Web & App Activity settings, which may include location information.
 
 ### welcome screen :
+
 ![](https://github.com/Ghaidaa19/mab3oot/blob/main/5.png)
+
 * Welcome message: The screen displays a personalized welcome message for Mohammad, making him feel valued and acknowledged.
 * Service introduction: The screen introduces Mab3oot's primary service - delivering a wide range of products straight to the user's doorstep. This includes groceries and favorite meals, as well as other unspecified items.
 * Navigation prompt: The "(Swipe to Continue/Skip)" prompt at the end suggests that there is more information to explore or skip, inviting the user to interact with the app and discover more features.
