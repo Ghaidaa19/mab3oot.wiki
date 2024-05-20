@@ -15,6 +15,17 @@ The primary target audience for the user guide includes:
 
 ## User Interface Overview:
 ![](https://github.com/Ghaidaa19/mab3oot/blob/main/1.png)
+1. A welcome sentence
+1. shopping basket
+1. Search box
+1. Filter boxes
+1. Account User 
+1. Drive tracking
+1. Send Item box
+1. Home Potton 
+1. Order Potton 
+1. Natefiction Potton 
+1. My Account 
 
 ## Features and Functionality:
 ### start loading page:
