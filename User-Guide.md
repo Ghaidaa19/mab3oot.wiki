@@ -202,21 +202,83 @@ Address Name: This field is for giving a nickname or label to the address, which
 * Save: This button saves the newly added address.
 
 ## Troubleshooting and FAQs:
-الاسئلة الاكثر تكرار
-1.How do I register for an account? To register for an account
-   1. install the Application
-   1. press on sign up
-   1. fill in the required personal information, (such as your name, email address, phone number, and create a password).4
 
-1.How do I book an appointment?
 
-   1. Log in into your account
-   1. navigate to the appointment booking section. Select your preferred doctor, choose an available date and time, 3.confirm your booking. 4.You will 
-      receive a confirmation notification
 
-1. How do I find a specific delivery driver?
+#### General
 
- Utilize the search function within the app to find a specific delivery driver by entering their name, vehicle type, or location. Alternatively, you can browse through a list of available drivers and filter by vehicle type or availability.
+1. Q: I can't log in. What should I do?
+Ensure you are entering the correct username/email/phone number and password. If you still can't log in, try resetting your password by clicking on "Reset Password". You can also try logging in using Google or Facebook if your account is linked.
+
+1. Q: I forgot my password. How can I reset it?
+Click on the "Reset Password" link on the login page. Enter your registered email or phone number to receive a verification code. Follow the instructions to set a new password.
+
+1. Q: Can I switch between customer and driver views?
+Yes, if you are registered as both a customer and a driver, you can switch views by selecting the appropriate option after logging in.
+
+
+####For Customers
+
+1. Q: How do I search for items?
+Use the search bar at the top of the app to search for categories, locations, or specific items.
+
+1. Q: How do I view categories and items?
+Once you log in as a customer, the system will display all available categories. Select a category to view the list of items within it.
+
+1. Q: How do I add items to my cart?
+Browse the items and click on the "Add to Cart" button for the items you wish to purchase.
+
+1. Q: Can I attach a picture or add a description to my order?
+Yes, you can attach a picture or add a written description to provide more details about your order.
+
+1. Q: How do I choose a specific location for my order?
+During the checkout process, you will be prompted to choose the location from which you want to order your items.
+
+1. Q: How can I view my cart?
+Click on the cart icon to view the items you have added to your cart.
+
+1. Q: How do I check out?
+After adding items to your cart, click on the "Check Out" button. Review your order, choose the payment method, and confirm the order.
+
+1. Q: How can I track my order?
+After placing an order, you can track its progress from the "Order Progress" section within the app.
+
+1. Q: How do I rate the driver's service?
+After the order is completed, you will be prompted to rate the driver’s service on a scale of 1 to 5 stars.
+
+1. Q: How do I manage my account?
+Go to the "Profile" section to view and update your account details, check your balance, and view your order history.
+
+1. Q: How do I apply to become a driver?
+In your customer profile, there is an option to apply as a driver. Click on it and follow the instructions to complete the application process.
+
+
+#### For Drivers
+
+1. Q: How do I register as a driver?
+If you are not yet registered, go to the "Apply as Driver" section from your customer profile and fill in the required details. The system will verify your data and qualifications.
+
+1. Q: How do I begin my shift?
+After logging in, you can start your shift by selecting the "Begin Shift" option.
+
+1. Q: How do I view available orders?
+ During your shift, you can view all placed orders by customers nearby on a map or in a list view.
+
+1. Q: How do I enter pricing for an order?
+When you choose an order to work on, you can enter the pricing of your choice. If the customer rejects your pricing, you will be notified and can re-price the order.
+
+1. Q: How can I track the order progress?
+Once you accept an order, you can track its progress through the "Order Progress" section.
+
+1. Q: How do I contact the customer?
+You can contact the customer directly through the app during the order progress for any clarifications or updates.
+
+1. Q: How do I upload receipts?
+ After completing the order, you can upload all trip’s receipts to the system and they will be sent to the customer as well.
+
+1. Q: How do I manage my driver account?
+Go to the "Profile" section to view and update your driver details, check your balance, and view your order history and ratings.
+
 
 ## Tips and Best Practices:
 ### Keep Your Information Updated: 
