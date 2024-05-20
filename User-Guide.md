@@ -28,6 +28,14 @@ The primary target audience for the user guide includes:
 * Facebook Login: Alternatively, you can log in using your Facebook account by clicking the "f Login with Facebook" button. 
 * Create New Account: If you don't have a Mab3oot account yet, you can create one by clicking the "Create New Account" button.
 ### create new account :
+![](https://github.com/Ghaidaa19/mab3oot/blob/main/3.png)
+
+* Select User Role: You can choose to create a new account as a Customer or a Driver.
+* Enter Personal Information: You need to provide your First Name, Last Name, Email Address, and Password. 
+* The Password field requires confirmation by entering it again.
+* Agree to Terms & Conditions: You must acknowledge that you have read and agreed to the Terms & Conditions and Private Policy of the platform by checking the box.
+* Create Account: After filling in all the required fields and agreeing to the Terms & Conditions, you can create your new account by clicking the "Create Account" button.
+### policy:
 
 ## Troubleshooting and FAQs:
 الاسئلة الاكثر تكرار
