@@ -61,7 +61,9 @@ The primary target audience for the user guide includes:
 * Welcome message: The screen displays a personalized welcome message for Mohammad, making him feel valued and acknowledged.
 * Service introduction: The screen introduces Mab3oot's primary service - delivering a wide range of products straight to the user's doorstep. This includes groceries and favorite meals, as well as other unspecified items.
 * Navigation prompt: The "(Swipe to Continue/Skip)" prompt at the end suggests that there is more information to explore or skip, inviting the user to interact with the app and discover more features.
+
 ![](https://github.com/Ghaidaa19/mab3oot/blob/main/6.png)
+
 * Customer Role: Users can order deliveries as a customer, presumably by selecting their desired products and confirming their delivery address.
 * Driver Role: Users have the opportunity to become the "driving force" behind the deliveries, meaning they can apply to become a delivery driver for the platform.
 * Switch Roles: A key functionality of this screen is the ability for users to easily switch between their customer and driver roles. This is done with just a click, providing users with double the opportunities to either order or deliver items.
