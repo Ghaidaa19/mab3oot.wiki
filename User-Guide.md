@@ -14,14 +14,9 @@ The primary target audience for the user guide includes:
 1. Drivers: Individuals who use the application to fulfill delivery requests. The guide will assist them in managing their delivery schedules, accepting orders, navigating to delivery locations, and utilizing any additional tools provided by the application.
 
 ## User Interface Overview:
-
+شرح الشاشة الرئيسيه
 ## Features and Functionality:
-1. Figma 
-1. Visual Studio 
-1. Firebase
-1. Microsoft Teams 
-1. Draw io
-1. Visual Studio Code
+كيف استخدم  اي اشي بالتطبيق 
 
 ## Troubleshooting and FAQs:
 1.How do I register for an account? To register for an account
