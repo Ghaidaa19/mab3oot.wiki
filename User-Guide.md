@@ -63,7 +63,9 @@ The primary target audience for the user guide includes:
 * Bidding System: Although not explicitly mentioned in the context, the name of the system suggests that it might include a bidding feature, possibly for bidding on delivery times or prices.
 * Get Started: This is likely a button or link for you to initiate the use of the system, possibly to start tracking an order or place a new order.
 ### home page:
+
 ![](https://github.com/Ghaidaa19/mab3oot/blob/main/8.png)
+
 * Deliver to: This field is pre-filled with "King Abduallahil Street", indicating that this is the default delivery location. Users can change this by typing in a new address.
 * Search Anything...: This is the main function of the screen. Users can type in what they want to order here. The "Q ༢ Food & Drinks Supermarket Health & Care Gifts" suggests that users can order a wide range of items, from food and drinks to health and care products, and even gifts.
 * Discover Mab3oot Services: This option likely takes the user to a page where they can learn more about the services offered by Mabboot.
@@ -71,7 +73,9 @@ The primary target audience for the user guide includes:
 * Pickup: This option might allow users to pick up their orders themselves, rather than having them delivered.
 * Home: This button likely takes the user back to the home screen of the app.
 ### orders:
+
 ![](https://github.com/Ghaidaa19/mab3oot/blob/main/10.png)
+
 * Order List: The screen displays a list of orders, each represented by an "Order #" followed by a unique identifier (e.g., #11223123).
 * Order Details: Each order entry shows the following information:
 * * Date (19 Mar, 2024)
@@ -86,14 +90,18 @@ The primary target audience for the user guide includes:
 * Filtering: The screen has three tabs: "Orders", "Delivery Orders", and "Pickup Orders". These tabs likely allow the user to filter the order list by type (all orders, delivery orders, or pickup orders).
 * Order Count: The screen displays the total number of orders (4) and the number of orders with a specific status (2, likely referring to the number of orders that are "Order Delivered").
 * Real-time Updates: The timestamp "9:41" suggests that the screen may update in real-time, reflecting changes to the order status or new orders as they are received.
+
 ![](https://github.com/Ghaidaa19/mab3oot/blob/main/11.png)
+
 * Order Placement: You can place an order by selecting items from the menu. In this case, you have ordered a "Big Mac Chicken Meal" with extra pickles and sauce, a medium Sprite, large fries, 48 pieces of Hanging Tomatoes, and a Red Pomegranate.
 * Order Status: The system displays the current status of your order, which is "Order Being Prepared".
 * Item Customization: You can customize your order by specifying extra toppings or ingredients. For example, you have requested "Extra Pickles" and "Extra Sauce" for your Big Mac Chicken Meal.
 * Delivery Information: The system displays the delivery address, which is your home address on King Abdullah I Street.
 * Payment Information: The system shows the total cost of your order, which includes the subtotal, delivery charges, tax, and services fees. The total cost of this order is JOD 10.960.
 * Order Number: Each order is assigned a unique order number for tracking and reference purposes. In this case, the order number is #1122331.
+
 ![](https://github.com/Ghaidaa19/mab3oot/blob/main/12.png)
+
 * Order Management: This includes the order number (#1122331), the name of the restaurant (Kiwi Juices and Smoothies), and the status of the order (Order in Delivery).
 * Driver Information: The name of the driver responsible for delivering the order is Adeeb Shaban.
 * Order Details: This includes the required items for the order. In this case, it's a Big Mac Chicken Meal, a medium-sized Sprite, large fries, extra pickles, extra sauce, 48 pieces of hanging tomatoes, and one red pomegranate.
