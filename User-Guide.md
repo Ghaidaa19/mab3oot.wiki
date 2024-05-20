@@ -55,8 +55,15 @@ The primary target audience for the user guide includes:
 ![](https://github.com/Ghaidaa19/mab3oot/blob/main/6.png)
 * Customer Role: Users can order deliveries as a customer, presumably by selecting their desired products and confirming their delivery address.
 * Driver Role: Users have the opportunity to become the "driving force" behind the deliveries, meaning they can apply to become a delivery driver for the platform.
+* Switch Roles: A key functionality of this screen is the ability for users to easily switch between their customer and driver roles. This is done with just a click, providing users with double the opportunities to either order or deliver items.
 
-Switch Roles: A key functionality of this screen is the ability for users to easily switch between their customer and driver roles. This is done with just a click, providing users with double the opportunities to either order or deliver items.
+![](https://github.com/Ghaidaa19/mab3oot/blob/main/7.png)
+
+* Real-Time Tracking: This feature keeps you updated about your order's journey from the store to your door. You can see the real-time status of your order.
+* Bidding System: Although not explicitly mentioned in the context, the name of the system suggests that it might include a bidding feature, possibly for bidding on delivery times or prices.
+* Get Started: This is likely a button or link for you to initiate the use of the system, possibly to start tracking an order or place a new order.
+
+
 ## Troubleshooting and FAQs:
 الاسئلة الاكثر تكرار
 1.How do I register for an account? To register for an account
