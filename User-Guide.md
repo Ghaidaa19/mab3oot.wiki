@@ -167,6 +167,17 @@ The primary target audience for the user guide includes:
 * Change Email Address: The user can modify their email address by clicking or tapping on the "Change" link next to the "Email Address" field.
 * Change Password: The user can change their password by clicking or tapping on the "Change" link next to the "Password" field.
 
+![](https://github.com/Ghaidaa19/mab3oot/blob/main/17.png)
+
+* Back Button: The arrow in the top left corner likely takes the user back to a previous screen, likely a general settings or profile page.
+* Saved Addresses: The title indicates that this page lists the user's stored addresses.
+* Add New Address: The "+" button allows users to input a new address, leading to a form or data entry screen.
+* Home Address: This section displays a pre-saved address labeled "Home Address".
+* Other Addresses: Two generic address entries ("Address Name 2" and "Address Name 3") are listed, suggesting the user can save multiple addresses.
+* Street Name, Building, Floor: This text under each address likely indicates placeholders for specific address details.
+* Selection Circle: The empty circles next to each address could indicate a selection function. Tapping the circle might allow the user to choose a * specific address for a related purpose within the app (e.g., delivery, billing).
+* Edit Button: The pencil icon next to each address suggests an edit function. Tapping it would likely take the user to a screen where they can modify the saved address.
+
 ## Troubleshooting and FAQs:
 الاسئلة الاكثر تكرار
 1.How do I register for an account? To register for an account
