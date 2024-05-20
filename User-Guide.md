@@ -70,7 +70,29 @@ The primary target audience for the user guide includes:
 * Send Items: This option might allow users to send items to others, perhaps as a gift or for another reason.
 * Pickup: This option might allow users to pick up their orders themselves, rather than having them delivered.
 * Home: This button likely takes the user back to the home screen of the app.
+### orders:
+![](https://github.com/Ghaidaa19/mab3oot/blob/main/10.png)
+* Order List: The screen displays a list of orders, each represented by an "Order #" followed by a unique identifier (e.g., #11223123).
+* Order Details: Each order entry shows the following information:
+* * Date (19 Mar, 2024)
+* * Items ordered (e.g., Large Orange Juice, Small Apple Juice, Big Mac Chicken Meal, Grand Chicken Meal)
+* * Quantity of each item (e.g., (1), (2))
+* * Delivery address (King Abdullah Street)
+* * Total cost (JOD 8.960, JOD 10.960)
+* Order Status: The screen displays the current status of each order, which can be one of the following:
+* * Order Being Prepared
+* * Order in Delivery
+* * Order Delivered (marked with a ✔ symbol)
+* Filtering: The screen has three tabs: "Orders", "Delivery Orders", and "Pickup Orders". These tabs likely allow the user to filter the order list by type (all orders, delivery orders, or pickup orders).
+* Order Count: The screen displays the total number of orders (4) and the number of orders with a specific status (2, likely referring to the number of orders that are "Order Delivered").
+* Real-time Updates: The timestamp "9:41" suggests that the screen may update in real-time, reflecting changes to the order status or new orders as they are received.
 
+* Order Placement: You can place an order by selecting items from the menu. In this case, you have ordered a "Big Mac Chicken Meal" with extra pickles and sauce, a medium Sprite, large fries, 48 pieces of Hanging Tomatoes, and a Red Pomegranate.
+* Order Status: The system displays the current status of your order, which is "Order Being Prepared".
+* Item Customization: You can customize your order by specifying extra toppings or ingredients. For example, you have requested "Extra Pickles" and "Extra Sauce" for your Big Mac Chicken Meal.
+* Delivery Information: The system displays the delivery address, which is your home address on King Abdullah I Street.
+* Payment Information: The system shows the total cost of your order, which includes the subtotal, delivery charges, tax, and services fees. The total cost of this order is JOD 10.960.
+* Order Number: Each order is assigned a unique order number for tracking and reference purposes. In this case, the order number is #1122331.
 
 ## Troubleshooting and FAQs:
 الاسئلة الاكثر تكرار
