@@ -178,6 +178,18 @@ The primary target audience for the user guide includes:
 * Selection Circle: The empty circles next to each address could indicate a selection function. Tapping the circle might allow the user to choose a * specific address for a related purpose within the app (e.g., delivery, billing).
 * Edit Button: The pencil icon next to each address suggests an edit function. Tapping it would likely take the user to a screen where they can modify the saved address.
 
+![](https://github.com/Ghaidaa19/mab3oot/blob/main/Screenshot%202024-05-19%20214651.png)
+
+* Add a New Address: This is the main function of the screen, allowing the user to create a new address entry.
+* Street: This field is for entering the street name, which is "Amman Street" in this case.
+* Building Name: This field is for specifying the building name, which is "Shaban" in this case.
+* Apartment No: This field is for entering the apartment number, which is "16" in this case.
+Address Name: This field is for giving a nickname or label to the address, which is "Home Address" in this case.
+* Edit on Map: This button likely allows the user to edit the address location on a map.
+* Floor: This field is for specifying the floor number, which is "1" in this case.
+* Search Location...: This field allows the user to search for a specific location.
+* Save: This button saves the newly added address.
+
 ## Troubleshooting and FAQs:
 الاسئلة الاكثر تكرار
 1.How do I register for an account? To register for an account
