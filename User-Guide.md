@@ -62,6 +62,14 @@ The primary target audience for the user guide includes:
 * Real-Time Tracking: This feature keeps you updated about your order's journey from the store to your door. You can see the real-time status of your order.
 * Bidding System: Although not explicitly mentioned in the context, the name of the system suggests that it might include a bidding feature, possibly for bidding on delivery times or prices.
 * Get Started: This is likely a button or link for you to initiate the use of the system, possibly to start tracking an order or place a new order.
+### home page:
+![](https://github.com/Ghaidaa19/mab3oot/blob/main/8.png)
+* Deliver to: This field is pre-filled with "King Abduallahil Street", indicating that this is the default delivery location. Users can change this by typing in a new address.
+* Search Anything...: This is the main function of the screen. Users can type in what they want to order here. The "Q ༢ Food & Drinks Supermarket Health & Care Gifts" suggests that users can order a wide range of items, from food and drinks to health and care products, and even gifts.
+* Discover Mab3oot Services: This option likely takes the user to a page where they can learn more about the services offered by Mabboot.
+* Send Items: This option might allow users to send items to others, perhaps as a gift or for another reason.
+* Pickup: This option might allow users to pick up their orders themselves, rather than having them delivered.
+* Home: This button likely takes the user back to the home screen of the app.
 
 
 ## Troubleshooting and FAQs:
